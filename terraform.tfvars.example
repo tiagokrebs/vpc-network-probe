@@ -1,0 +1,21 @@
+# Standalone usage — fill in your own values
+# Remove regions you don't need, add regions you do
+
+regions = {
+  "us-east-1" = {
+    vpc_id             = "vpc-xxxxxxxxx"
+    subnet_ids         = ["subnet-aaa", "subnet-bbb", "subnet-ccc", "subnet-ddd"]
+    lambda_role_arn    = "arn:aws:iam::123456789:role/lambda-role"
+    security_group_ids = ["sg-xxxxxxxxx"]
+  }
+  "eu-west-1" = {
+    vpc_id             = "vpc-yyyyyyyyy"
+    subnet_ids         = ["subnet-eee", "subnet-fff", "subnet-ggg", "subnet-hhh"]
+    lambda_role_arn    = "arn:aws:iam::123456789:role/lambda-role"
+    security_group_ids = ["sg-yyyyyyyyy"]
+  }
+}
+
+function_name_prefix = "connectivity-test"
+ca_bundle_ssm_param  = "/connectivity-test/ca-bundle"
+# tools_layer_arn    = "arn:aws:lambda:us-east-1:123456789:layer:network-tools:1"

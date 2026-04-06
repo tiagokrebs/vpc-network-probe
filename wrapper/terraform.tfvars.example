@@ -1,0 +1,6 @@
+infra_module_source  = "../infra"        # local path
+# infra_module_source = "artifactory.example.com/infra-module"  # or Artifactory
+
+function_name_prefix = "connectivity-test"
+ca_bundle_ssm_param  = "/connectivity-test/ca-bundle"
+# tools_layer_arn    = "arn:aws:lambda:us-east-1:123456789:layer:network-tools:1"
